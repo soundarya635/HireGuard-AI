@@ -1,0 +1,10 @@
+﻿[
+  {
+    "_id": "comp_001",
+    "companyId": "comp_001",
+    "userId": "usr_001",
+    "reason": "Asked for $500 upfront for equipment.",
+    "status": "UNDER_REVIEW",
+    "createdAt": "2024-03-05T08:30:00Z"
+  }
+]
